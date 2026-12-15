@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Hanami.Wpf/Hanami.Wpf.csproj" />
+  </Folder>
+</Solution>
