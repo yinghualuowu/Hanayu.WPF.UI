@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Hanayu.WPF.UI/Hanayu.WPF.UI.csproj" />
+  </Folder>
+</Solution>
