@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TextBox · Hanayu.WPF.UI</title>
+
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="textbox.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="foundations.html">基础规范</a>
+      <a href="button.html">Button</a>
+      <a href="textbox.html" aria-current="page">TextBox</a>
+    </nav>
+    <h1>TextBox</h1>
+    <section>
+      <h2>正常、悬停、聚焦、禁用</h2>
+      <div class="ctrl-grid">
+        <div class="ctrl-panel theme-light">
+          <div class="theme-label">
+            <span>Light</span>
+            <span>四态</span>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">输入框 Input</div>
+            <div class="inp-line">
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp" value="正常" />
+                <div class="st-label">正常</div>
+              </div>
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp hover" value="Hover" />
+                <div class="st-label">Hover</div>
+              </div>
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp pressed" value="聚焦" />
+                <div class="st-label">聚焦</div>
+              </div>
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp disabled" value="禁用" disabled />
+                <div class="st-label">禁用</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ctrl-panel theme-dark">
+          <div class="theme-label">
+            <span>Dark</span>
+            <span>四态</span>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">输入框 Input</div>
+            <div class="inp-line">
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp" value="正常" />
+                <div class="st-label">正常</div>
+              </div>
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp hover" value="Hover" />
+                <div class="st-label">Hover</div>
+              </div>
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp pressed" value="聚焦" />
+                <div class="st-label">聚焦</div>
+              </div>
+              <div class="inp-col">
+                <input tabindex="-1" readonly class="inp disabled" value="禁用" disabled />
+                <div class="st-label">禁用</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>点进输入框，再按 Tab 移出焦点</h2>
+      <div class="ctrl-grid">
+        <div class="ctrl-panel theme-light">
+          <div class="theme-label">浅色</div>
+          <div class="inp-line">
+            <input class="inp live" aria-label="名称" placeholder="请输入名称" />
+            <input class="inp live" disabled value="不可编辑" />
+          </div>
+        </div>
+        <div class="ctrl-panel theme-dark">
+          <div class="theme-label">深色</div>
+          <div class="inp-line">
+            <input class="inp live" aria-label="名称" placeholder="请输入名称" />
+            <input class="inp live" disabled value="不可编辑" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

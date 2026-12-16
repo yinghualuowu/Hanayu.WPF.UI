@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hanayu 主题规范</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="foundations.css" />
+    <link rel="stylesheet" href="button.css" />
+    <link rel="stylesheet" href="textbox.css" />
+  </head>
+  <body>
+    <h1>Hanayu · 清冷透亮</h1>
+    <div class="sub">Hanayu.WPF.UI 默认主题 —— 清透冷蓝 + 纯中性灰 + 高可点性</div>
+    <div class="desc">
+      主色 #1E6FF2 保持鲜亮；中性灰调纯、调轻（外底 #E2E7ED、边框 #D6DCE4）；深色底 #1A1D23
+      冷而不闷。冷调保留，质感从"墨灰"换成"清蓝"。
+    </div>
+
+    <section>
+      <h2>字体族</h2>
+      <div class="font-body">正文：Microsoft YaHei UI → Microsoft YaHei → PingFang SC → sans-serif</div>
+      <div class="font-number">数字 / 百分比：Arial（tabular-nums）</div>
+      <div class="note gap-small">
+        雅黑仅提供 Regular(400) / Bold(700) 两档字重，标题统一用 Bold，不引入新字体。
+      </div>
+    </section>
+
+    <section>
+      <h2>排版层级（8 档 · 通用示例文本）</h2>
+      <div class="theme-light sample-label">预览：Light / Dark 并排</div>
+      <div class="type-row">
+        <div class="meta">
+          <b>主标题</b>
+          <code>19px / Bold / 1.4</code>
+        </div>
+        <div class="preview theme-light"><div class="sample t-title">标题示例文本</div></div>
+        <div class="preview theme-dark"><div class="sample t-title">标题示例文本</div></div>
+      </div>
+      <div class="type-row">
+        <div class="meta">
+          <b>一级标题</b>
+          <code>18px / Bold / 24</code>
+        </div>
+        <div class="preview theme-light"><div class="sample t-h1">一级标题示例文本</div></div>
+        <div class="preview theme-dark"><div class="sample t-h1">一级标题示例文本</div></div>
+      </div>
+      <div class="type-row">
+        <div class="meta">
+          <b>二级标题</b>
+          <code>17px / Bold / 24</code>
+        </div>
+        <div class="preview theme-light"><div class="sample t-h2">二级标题示例文本</div></div>
+        <div class="preview theme-dark"><div class="sample t-h2">二级标题示例文本</div></div>
+      </div>
+      <div class="type-row">
+        <div class="meta">
+          <b>三级标题</b>
+          <code>16px / Bold / 22</code>
+        </div>
+        <div class="preview theme-light"><div class="sample t-h3">三级标题示例文本</div></div>
+        <div class="preview theme-dark"><div class="sample t-h3">三级标题示例文本</div></div>
+      </div>
+      <div class="type-row">
+        <div class="meta">
+          <b>四级标题</b>
+          <code>15px / Bold / 24</code>
+        </div>
+        <div class="preview theme-light"><div class="sample t-h4">四级标题示例文本</div></div>
+        <div class="preview theme-dark"><div class="sample t-h4">四级标题示例文本</div></div>
+      </div>
+      <div class="type-row">
+        <div class="meta">
+          <b>正文</b>
+          <code>14px / Regular / 20</code>
+        </div>
+        <div class="preview theme-light">
+          <div class="sample body t-body">正文示例文本，用于常规内容。</div>
+        </div>
+        <div class="preview theme-dark">
+          <div class="sample body t-body">正文示例文本，用于常规内容。</div>
+        </div>
+      </div>
+      <div class="type-row">
+        <div class="meta">
+          <b>次要正文</b>
+          <code>13px / Regular / 20</code>
+        </div>
+        <div class="preview theme-light"><div class="sample body t-sec">次要正文示例文本。</div></div>
+        <div class="preview theme-dark"><div class="sample body t-sec">次要正文示例文本。</div></div>
+      </div>
+      <div class="type-row">
+        <div class="meta">
+          <b>辅助说明</b>
+          <code>12px / Regular / 18</code>
+        </div>
+        <div class="preview theme-light"><div class="sample cap t-cap">辅助说明示例文本。</div></div>
+        <div class="preview theme-dark"><div class="sample cap t-cap">辅助说明示例文本。</div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>间距阶梯（基础定义 · 具体由控件选用）</h2>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Space.1</b>
+          <code>4px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="bar space-4"></span>
+          <span class="note-light">4</span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Space.2</b>
+          <code>8px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="bar space-8"></span>
+          <span class="note-light">8</span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Space.3</b>
+          <code>12px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="bar space-12"></span>
+          <span class="note-light">12</span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Space.4</b>
+          <code>16px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="bar space-16"></span>
+          <span class="note-light">16</span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Space.5</b>
+          <code>24px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="bar space-24"></span>
+          <span class="note-light">24</span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Space.6</b>
+          <code>32px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="bar space-32"></span>
+          <span class="note-light">32</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>圆角阶梯（基础定义 · 具体由控件选用）</h2>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Radius.Small</b>
+          <code>4px</code>
+        </div>
+        <div class="scale-viz"><span class="rad-box radius-4"></span></div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Radius.Medium</b>
+          <code>8px</code>
+        </div>
+        <div class="scale-viz"><span class="rad-box radius-8"></span></div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Radius.Large</b>
+          <code>12px</code>
+        </div>
+        <div class="scale-viz"><span class="rad-box radius-12"></span></div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Radius.Pill</b>
+          <code>999px</code>
+        </div>
+        <div class="scale-viz"><span class="rad-box radius-999"></span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>描边宽度（基础定义 · 具体由控件选用）</h2>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Stroke.Thin</b>
+          <code>1px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="stroke-box stroke-1"></span>
+          <span class="note-light">常规边框 / 分割线</span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Stroke.Focus</b>
+          <code>2px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="stroke-box stroke-2"></span>
+          <span class="note-light">焦点描边（配 Focus.Outline）</span>
+        </div>
+      </div>
+      <div class="scale-row">
+        <div class="lbl">
+          <b>Stroke.Selected</b>
+          <code>3px</code>
+        </div>
+        <div class="scale-viz">
+          <span class="stroke-box stroke-3"></span>
+          <span class="note-light">选中指示条（如 Tab 底部）</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>阴影 · 遮罩 · 不透明度</h2>
+      <div class="note">Light / Dark 各一套；阴影用 WPF DropShadowEffect 对应</div>
+      <div class="ctrl-grid">
+        <div class="ctrl-panel theme-light">
+          <div class="theme-label">
+            <span>Light</span>
+            <span>Elevation / Scrim / Opacity</span>
+          </div>
+          <div class="shadow-demo">
+            <div class="shadow-card">Shadow.Card</div>
+            <div class="shadow-card dialog">Shadow.Dialog</div>
+            <div class="shadow-card toast">Shadow.Toast</div>
+          </div>
+          <div class="opacity-row">
+            <div class="overlay-light">
+              <div class="scrim"></div>
+              <div class="overlay-text-light">Overlay.Scrim</div>
+            </div>
+            <div class="note-light-detail">
+              <b class="text-secondary">Overlay.Scrim</b>
+              <br />
+              <code class="font-arial">rgba(20,30,44,.34)</code>
+              <br />
+              模态遮罩
+            </div>
+          </div>
+          <div class="gap-medium">
+            <div class="row-label note-light-title">Opacity.Disabled</div>
+            <div class="opacity-demo">
+              <span class="opacity-box">正常</span>
+              <span class="opacity-box dis">禁用 45%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ctrl-panel theme-dark">
+          <div class="theme-label">
+            <span>Dark</span>
+            <span>Elevation / Scrim / Opacity</span>
+          </div>
+          <div class="shadow-demo">
+            <div class="shadow-card">Shadow.Card</div>
+            <div class="shadow-card dialog">Shadow.Dialog</div>
+            <div class="shadow-card toast">Shadow.Toast</div>
+          </div>
+          <div class="opacity-row">
+            <div class="overlay-dark">
+              <div class="scrim"></div>
+              <div class="overlay-text-dark">Overlay.Scrim</div>
+            </div>
+            <div class="note-dark-detail">
+              <b class="text-light">Overlay.Scrim</b>
+              <br />
+              <code class="font-arial">rgba(0,0,0,.62)</code>
+              <br />
+              模态遮罩
+            </div>
+          </div>
+          <div class="gap-medium">
+            <div class="row-label note-dark-title">Opacity.Disabled</div>
+            <div class="opacity-demo">
+              <span class="opacity-box">正常</span>
+              <span class="opacity-box dis">禁用 45%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>语义色（Light / Dark 双主题）</h2>
+      <div class="token-head">
+        <span>Token / 说明</span>
+        <span class="light">Light</span>
+        <span class="dark">Dark</span>
+      </div>
+
+      <div class="group">
+        <h3>文字 Text</h3>
+        <div class="token">
+          <span class="name">
+            <b>Text.Primary</b>
+            <span>正文主色</span>
+          </span>
+          <span class="chip swatch-text-primary theme-light"></span>
+          <code>#1A1D24</code>
+          <span class="chip swatch-text-primary theme-dark"></span>
+          <code>#EDF0F5</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Text.Heading</b>
+            <span>标题文字</span>
+          </span>
+          <span class="chip swatch-text-heading theme-light"></span>
+          <code>#12141A</code>
+          <span class="chip swatch-text-heading theme-dark"></span>
+          <code>#F7F9FB</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Text.Secondary</b>
+            <span>次要文字</span>
+          </span>
+          <span class="chip swatch-text-secondary theme-light"></span>
+          <code>#4A5260</code>
+          <span class="chip swatch-text-secondary theme-dark"></span>
+          <code>#B4BCC8</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Text.Muted</b>
+            <span>辅助/弱化文字</span>
+          </span>
+          <span class="chip swatch-text-muted theme-light"></span>
+          <code>#7C8492</code>
+          <span class="chip swatch-text-muted theme-dark"></span>
+          <code>#848D9A</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Text.Link</b>
+            <span>链接文字</span>
+          </span>
+          <span class="chip swatch-text-link theme-light"></span>
+          <code>#1E6FF2</code>
+          <span class="chip swatch-text-link theme-dark"></span>
+          <code>#6BA5FF</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Text.OnPrimary</b>
+            <span>主色上的文字</span>
+          </span>
+          <span class="chip swatch-text-onprimary theme-light"></span>
+          <code>#FFFFFF</code>
+          <span class="chip swatch-text-onprimary theme-light"></span>
+          <code>#FFFFFF</code>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>品牌 Brand</h3>
+        <div class="token">
+          <span class="name">
+            <b>Brand.Primary</b>
+            <span>品牌主色 · 清透冷蓝</span>
+          </span>
+          <span class="chip swatch-text-link theme-light"></span>
+          <code>#1E6FF2</code>
+          <span class="chip swatch-brand-primary theme-dark"></span>
+          <code>#4C8DFF</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Brand.Hover</b>
+            <span>品牌色悬停</span>
+          </span>
+          <span class="chip swatch-brand-hover theme-light"></span>
+          <code>#1560D8</code>
+          <span class="chip swatch-brand-hover theme-dark"></span>
+          <code>#649EFF</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Brand.Pressed</b>
+            <span>品牌色按下</span>
+          </span>
+          <span class="chip swatch-brand-pressed theme-light"></span>
+          <code>#0F4FB5</code>
+          <span class="chip swatch-brand-pressed theme-dark"></span>
+          <code>#3578EA</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Brand.Subtle</b>
+            <span>品牌浅底</span>
+          </span>
+          <span class="chip swatch-brand-subtle theme-light"></span>
+          <code>#E8F1FE</code>
+          <span class="chip swatch-brand-subtle theme-dark"></span>
+          <code>#172A47</code>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>背景 Background</h3>
+        <div class="token">
+          <span class="name">
+            <b>Background.Outer</b>
+            <span>画布外底色 · 冷灰</span>
+          </span>
+          <span class="chip swatch-bg-outer theme-light"></span>
+          <code>#E2E7ED</code>
+          <span class="chip swatch-bg-outer theme-dark"></span>
+          <code>#121419</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Background.Canvas</b>
+            <span>页面/卡片底色 · 纯白</span>
+          </span>
+          <span class="chip swatch-text-onprimary theme-light"></span>
+          <code>#FFFFFF</code>
+          <span class="chip swatch-bg-canvas theme-dark"></span>
+          <code>#1A1D23</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Background.Header</b>
+            <span>表头/弱底色</span>
+          </span>
+          <span class="chip swatch-bg-header theme-light"></span>
+          <code>#F5F7FA</code>
+          <span class="chip swatch-bg-header theme-dark"></span>
+          <code>#22262E</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Background.Hover</b>
+            <span>悬停底色</span>
+          </span>
+          <span class="chip swatch-bg-hover theme-light"></span>
+          <code>#EEF2F7</code>
+          <span class="chip swatch-bg-hover theme-dark"></span>
+          <code>#2B303A</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Background.Info</b>
+            <span>信息提示底</span>
+          </span>
+          <span class="chip swatch-brand-subtle theme-light"></span>
+          <code>#E8F1FE</code>
+          <span class="chip swatch-brand-subtle theme-dark"></span>
+          <code>#172A47</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Background.Warning</b>
+            <span>警告提示底</span>
+          </span>
+          <span class="chip swatch-bg-warning theme-light"></span>
+          <code>#FBF3E2</code>
+          <span class="chip swatch-bg-warning theme-dark"></span>
+          <code>#332B1A</code>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>边框 Border</h3>
+        <div class="token">
+          <span class="name">
+            <b>Border.Default</b>
+            <span>默认边框</span>
+          </span>
+          <span class="chip swatch-border-default theme-light"></span>
+          <code>#D6DCE4</code>
+          <span class="chip swatch-border-default theme-dark"></span>
+          <code>#363E49</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Border.Subtle</b>
+            <span>弱化边框</span>
+          </span>
+          <span class="chip swatch-border-subtle theme-light"></span>
+          <code>#E6EAF0</code>
+          <span class="chip swatch-border-subtle theme-dark"></span>
+          <code>#2A3039</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Border.Input</b>
+            <span>输入框边框</span>
+          </span>
+          <span class="chip swatch-border-input theme-light"></span>
+          <code>#BAC3CE</code>
+          <span class="chip swatch-border-input theme-dark"></span>
+          <code>#4A545F</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>Border.InputHover</b>
+            <span>输入框悬停边框</span>
+          </span>
+          <span class="chip swatch-border-input-hover theme-light"></span>
+          <code>#95A2B2</code>
+          <span class="chip swatch-border-input-hover theme-dark"></span>
+          <code>#616D7A</code>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>状态 State</h3>
+        <div class="token">
+          <span class="name">
+            <b>State.Danger</b>
+            <span>危险/错误 · 朱红</span>
+          </span>
+          <span class="chip swatch-state-danger theme-light"></span>
+          <code>#E0433A</code>
+          <span class="chip swatch-state-danger theme-dark"></span>
+          <code>#EC5A4F</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>State.DangerHover</b>
+            <span>危险悬停</span>
+          </span>
+          <span class="chip swatch-state-danger-hover theme-light"></span>
+          <code>#C9352D</code>
+          <span class="chip swatch-state-danger-hover theme-dark"></span>
+          <code>#F5766C</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>State.DangerPressed</b>
+            <span>危险按下</span>
+          </span>
+          <span class="chip swatch-state-danger-pressed theme-light"></span>
+          <code>#A82A23</code>
+          <span class="chip swatch-state-danger-pressed theme-dark"></span>
+          <code>#CC463D</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>State.Warning</b>
+            <span>警告 · 橙黄</span>
+          </span>
+          <span class="chip swatch-state-warning theme-light"></span>
+          <code>#E8912A</code>
+          <span class="chip swatch-state-warning theme-dark"></span>
+          <code>#F0A042</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>State.Success</b>
+            <span>成功 · 翠绿</span>
+          </span>
+          <span class="chip swatch-state-success theme-light"></span>
+          <code>#1F9D6E</code>
+          <span class="chip swatch-state-success theme-dark"></span>
+          <code>#2FBC86</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>State.ErrorText</b>
+            <span>错误文字</span>
+          </span>
+          <span class="chip swatch-state-error-text theme-light"></span>
+          <code>#C9342D</code>
+          <span class="chip swatch-state-error-text theme-dark"></span>
+          <code>#F26F63</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>State.DisabledBg</b>
+            <span>禁用底色 · 灰</span>
+          </span>
+          <span class="chip swatch-state-disabled-bg theme-light"></span>
+          <code>#E7EBF0</code>
+          <span class="chip swatch-state-disabled-bg theme-dark"></span>
+          <code>#2B313A</code>
+        </div>
+        <div class="token">
+          <span class="name">
+            <b>State.DisabledText</b>
+            <span>禁用文字 · 灰</span>
+          </span>
+          <span class="chip swatch-state-disabled-text theme-light"></span>
+          <code>#9CA4B0</code>
+          <span class="chip swatch-state-disabled-text theme-dark"></span>
+          <code>#606975</code>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>焦点 Focus</h3>
+        <div class="token">
+          <span class="name">
+            <b>Focus.Outline</b>
+            <span>焦点描边 · 亮蓝</span>
+          </span>
+          <span class="chip swatch-focus-outline theme-light"></span>
+          <code>#5B95F5</code>
+          <span class="chip swatch-text-link theme-dark"></span>
+          <code>#6BA5FF</code>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>控件四态（正常 / Hover / 点击 / 禁用）</h2>
+      <div class="ctrl-grid">
+        <div class="ctrl-panel theme-light">
+          <div class="theme-label">
+            <span>Light</span>
+            <span>四态</span>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">主按钮 Primary</div>
+            <div class="btn-line">
+              <span class="btn primary">正常</span>
+              <span class="btn primary hover">Hover</span>
+              <span class="btn primary pressed">点击</span>
+              <span class="btn primary disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">次按钮 Minor</div>
+            <div class="btn-line">
+              <span class="btn minor">正常</span>
+              <span class="btn minor hover">Hover</span>
+              <span class="btn minor pressed">点击</span>
+              <span class="btn minor disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">危险按钮 Danger</div>
+            <div class="btn-line">
+              <span class="btn danger">正常</span>
+              <span class="btn danger hover">Hover</span>
+              <span class="btn danger pressed">点击</span>
+              <span class="btn danger disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">输入框 Input</div>
+            <div class="inp-line">
+              <div class="inp-col">
+                <input class="inp" value="正常" />
+                <div class="st-label">正常</div>
+              </div>
+              <div class="inp-col">
+                <input class="inp hover" value="Hover" />
+                <div class="st-label">Hover</div>
+              </div>
+              <div class="inp-col">
+                <input class="inp pressed" value="点击" />
+                <div class="st-label">点击 / 聚焦</div>
+              </div>
+              <div class="inp-col">
+                <input class="inp disabled" value="禁用" disabled />
+                <div class="st-label">禁用</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ctrl-panel theme-dark">
+          <div class="theme-label">
+            <span>Dark</span>
+            <span>四态</span>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">主按钮 Primary</div>
+            <div class="btn-line">
+              <span class="btn primary">正常</span>
+              <span class="btn primary hover">Hover</span>
+              <span class="btn primary pressed">点击</span>
+              <span class="btn primary disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">次按钮 Minor</div>
+            <div class="btn-line">
+              <span class="btn minor">正常</span>
+              <span class="btn minor hover">Hover</span>
+              <span class="btn minor pressed">点击</span>
+              <span class="btn minor disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">危险按钮 Danger</div>
+            <div class="btn-line">
+              <span class="btn danger">正常</span>
+              <span class="btn danger hover">Hover</span>
+              <span class="btn danger pressed">点击</span>
+              <span class="btn danger disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">输入框 Input</div>
+            <div class="inp-line">
+              <div class="inp-col">
+                <input class="inp" value="正常" />
+                <div class="st-label">正常</div>
+              </div>
+              <div class="inp-col">
+                <input class="inp hover" value="Hover" />
+                <div class="st-label">Hover</div>
+              </div>
+              <div class="inp-col">
+                <input class="inp pressed" value="点击" />
+                <div class="st-label">点击 / 聚焦</div>
+              </div>
+              <div class="inp-col">
+                <input class="inp disabled" value="禁用" disabled />
+                <div class="st-label">禁用</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+.btn-line {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 5px;
+  font:
+    700 13px/34px "Microsoft YaHei UI",
+    sans-serif;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.btn.primary {
+  background: var(--brand-primary);
+  color: var(--text-onprimary);
+}
+
+.btn.primary.hover,
+.btn.primary.live:enabled:hover {
+  background: var(--brand-hover);
+}
+
+.btn.primary.pressed,
+.btn.primary.live:enabled:active {
+  background: var(--brand-pressed);
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.18);
+}
+
+.btn.primary.disabled,
+.btn.primary.live:disabled {
+  background: var(--state-disabled-bg);
+  color: var(--state-disabled-text);
+}
+
+.btn.minor {
+  background: var(--bg-canvas);
+  border-color: var(--border-input);
+  color: var(--text-primary);
+}
+
+.btn.minor.hover,
+.btn.minor.live:enabled:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-input-hover);
+}
+
+.btn.minor.pressed,
+.btn.minor.live:enabled:active {
+  background: var(--brand-subtle);
+  border-color: var(--brand-primary);
+}
+
+.btn.minor.disabled,
+.btn.minor.live:disabled {
+  background: var(--bg-header);
+  border-color: var(--border-default);
+  color: var(--state-disabled-text);
+}
+
+.btn.danger {
+  background: var(--state-danger);
+  color: #fff;
+}
+
+.btn.danger.hover,
+.btn.danger.live:enabled:hover {
+  background: var(--state-danger-hover);
+}
+
+.btn.danger.pressed,
+.btn.danger.live:enabled:active {
+  background: var(--state-danger-pressed);
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+.btn.danger.disabled,
+.btn.danger.live:disabled {
+  background: var(--state-disabled-bg);
+  color: var(--state-disabled-text);
+}
+
+.btn.live:enabled {
+  cursor: pointer;
+}
+
+.btn.live:focus-visible {
+  outline: 2px solid var(--focus-outline, #5b95f5);
+  outline-offset: 2px;
+}

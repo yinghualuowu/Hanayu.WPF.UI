@@ -1,0 +1,508 @@
+.type-row {
+  display: grid;
+  grid-template-columns: 200px 1fr 1fr;
+  gap: 14px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px dashed #e6eaf0;
+}
+
+.type-row:last-child {
+  border-bottom: 0;
+}
+
+.type-row .meta {
+  font-size: 12px;
+  line-height: 17px;
+  color: #7c8492;
+}
+
+.type-row .meta b {
+  display: block;
+  font-size: 12px;
+  color: #4a5260;
+  font-weight: 700;
+}
+
+.type-row .meta code {
+  font-family: Arial, sans-serif;
+  color: #7c8492;
+}
+
+.preview {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+}
+
+.t-title {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.t-h1 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.t-h2 {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.t-h3 {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.t-h4 {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.t-body {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.t-sec {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.t-cap {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  color: var(--text-muted);
+}
+
+.sample {
+  color: var(--text-heading);
+}
+
+.sample.body {
+  color: var(--text-primary);
+}
+
+.sample.cap {
+  color: var(--text-muted);
+}
+
+.scale-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px dashed #e6eaf0;
+}
+
+.scale-row:last-child {
+  border-bottom: 0;
+}
+
+.scale-row .lbl {
+  font-size: 12px;
+  line-height: 16px;
+  color: #7c8492;
+}
+
+.scale-row .lbl b {
+  display: block;
+  font-size: 12px;
+  color: #4a5260;
+  font-weight: 700;
+}
+
+.scale-row .lbl code {
+  font-family: Arial, sans-serif;
+  color: #7c8492;
+}
+
+.scale-viz {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.bar {
+  background: #1e6ff2;
+  border-radius: 2px;
+  height: 18px;
+}
+
+.rad-box {
+  width: 56px;
+  height: 40px;
+  background: #e8f1fe;
+  border: 1px solid #1e6ff2;
+}
+
+.stroke-box {
+  width: 72px;
+  height: 28px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.shadow-demo {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.shadow-card {
+  width: 120px;
+  height: 64px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-card.dialog {
+  box-shadow: var(--shadow-dialog);
+}
+
+.shadow-card.toast {
+  box-shadow: var(--shadow-toast);
+}
+
+.opacity-demo {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.opacity-box {
+  width: 96px;
+  height: 36px;
+  border-radius: 5px;
+  background: var(--brand-primary);
+  color: #fff;
+  font:
+    700 13px/36px "Microsoft YaHei UI",
+    sans-serif;
+  text-align: center;
+}
+
+.opacity-box.dis {
+  opacity: var(--opacity-disabled);
+}
+
+.group {
+  margin-bottom: 20px;
+}
+
+.group:last-child {
+  margin-bottom: 0;
+}
+
+.group h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4a5260;
+  margin: 0 0 10px;
+}
+
+.token {
+  display: grid;
+  grid-template-columns: 230px 28px 74px 28px 74px;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px dashed #e6eaf0;
+  font-size: 12px;
+}
+
+.token:last-child {
+  border-bottom: 0;
+}
+
+.token .name {
+  line-height: 16px;
+}
+
+.token .name b {
+  display: block;
+  font-weight: 700;
+  color: #4a5260;
+}
+
+.token .name span {
+  display: block;
+  font-size: 11px;
+  color: #7c8492;
+  margin-top: 1px;
+}
+
+.token .chip {
+  height: 22px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.token code {
+  font-family: Arial, sans-serif;
+  color: #7c8492;
+}
+
+.token-head {
+  display: grid;
+  grid-template-columns: 230px 28px 74px 28px 74px;
+  gap: 10px;
+  font-size: 11px;
+  color: #7c8492;
+  padding-bottom: 4px;
+}
+
+.token-head .light {
+  grid-column: 2 / span 2;
+}
+
+.token-head .dark {
+  grid-column: 4 / span 2;
+}
+
+.font-body {
+  font:
+    14px "Microsoft YaHei UI",
+    "Microsoft YaHei",
+    "PingFang SC",
+    sans-serif;
+}
+.font-number {
+  font:
+    700 16px Arial,
+    sans-serif;
+  margin-top: 6px;
+}
+.gap-small {
+  margin-top: 10px;
+}
+.sample-label {
+  display: inline-block;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.space-4 {
+  width: 4px;
+}
+.note-light {
+  font-size: 12px;
+  color: #7c8492;
+}
+.space-8 {
+  width: 8px;
+}
+.space-12 {
+  width: 12px;
+}
+.space-16 {
+  width: 16px;
+}
+.space-24 {
+  width: 24px;
+}
+.space-32 {
+  width: 32px;
+}
+.radius-4 {
+  border-radius: 4px;
+}
+.radius-8 {
+  border-radius: 8px;
+}
+.radius-12 {
+  border-radius: 12px;
+}
+.radius-999 {
+  border-radius: 999px;
+}
+.stroke-1 {
+  border: 1px solid #d6dce4;
+}
+.stroke-2 {
+  border: 2px solid #5b95f5;
+}
+.stroke-3 {
+  border: 3px solid #1e6ff2;
+}
+.opacity-row {
+  margin-top: 16px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.overlay-light {
+  width: 120px;
+  height: 56px;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #d6dce4;
+  position: relative;
+  overflow: hidden;
+}
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--overlay-scrim);
+}
+.overlay-text-light {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: #fff;
+  font-weight: 700;
+}
+.note-light-detail {
+  font-size: 12px;
+  color: #7c8492;
+  line-height: 18px;
+}
+.text-secondary {
+  color: #4a5260;
+}
+.font-arial {
+  font-family: Arial, sans-serif;
+}
+.gap-medium {
+  margin-top: 16px;
+}
+.note-light-title {
+  font-size: 12px;
+  color: #7c8492;
+  margin-bottom: 7px;
+}
+.overlay-dark {
+  width: 120px;
+  height: 56px;
+  border-radius: 6px;
+  background: #1a1d23;
+  border: 1px solid #363e49;
+  position: relative;
+  overflow: hidden;
+}
+.overlay-text-dark {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: #edf0f5;
+  font-weight: 700;
+}
+.note-dark-detail {
+  font-size: 12px;
+  color: #b4bcc8;
+  line-height: 18px;
+}
+.text-light {
+  color: #edf0f5;
+}
+.note-dark-title {
+  font-size: 12px;
+  color: #b4bcc8;
+  margin-bottom: 7px;
+}
+.swatch-text-primary {
+  background: var(--text-primary);
+}
+.swatch-text-heading {
+  background: var(--text-heading);
+}
+.swatch-text-secondary {
+  background: var(--text-secondary);
+}
+.swatch-text-muted {
+  background: var(--text-muted);
+}
+.swatch-text-link {
+  background: var(--text-link);
+}
+.swatch-text-onprimary {
+  background: var(--text-onprimary);
+}
+.swatch-brand-primary {
+  background: var(--brand-primary);
+}
+.swatch-brand-hover {
+  background: var(--brand-hover);
+}
+.swatch-brand-pressed {
+  background: var(--brand-pressed);
+}
+.swatch-brand-subtle {
+  background: var(--brand-subtle);
+}
+.swatch-bg-outer {
+  background: var(--bg-outer);
+}
+.swatch-bg-canvas {
+  background: var(--bg-canvas);
+}
+.swatch-bg-header {
+  background: var(--bg-header);
+}
+.swatch-bg-hover {
+  background: var(--bg-hover);
+}
+.swatch-bg-warning {
+  background: var(--bg-warning);
+}
+.swatch-border-default {
+  background: var(--border-default);
+}
+.swatch-border-subtle {
+  background: var(--border-subtle);
+}
+.swatch-border-input {
+  background: var(--border-input);
+}
+.swatch-border-input-hover {
+  background: var(--border-input-hover);
+}
+.swatch-state-danger {
+  background: var(--state-danger);
+}
+.swatch-state-danger-hover {
+  background: var(--state-danger-hover);
+}
+.swatch-state-danger-pressed {
+  background: var(--state-danger-pressed);
+}
+.swatch-state-warning {
+  background: var(--state-warning);
+}
+.swatch-state-success {
+  background: var(--state-success);
+}
+.swatch-state-error-text {
+  background: var(--state-error-text);
+}
+.swatch-state-disabled-bg {
+  background: var(--state-disabled-bg);
+}
+.swatch-state-disabled-text {
+  background: var(--state-disabled-text);
+}
+.swatch-focus-outline {
+  background: var(--focus-outline);
+}

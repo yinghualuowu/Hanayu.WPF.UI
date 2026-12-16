@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Button · Hanayu.WPF.UI</title>
+
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="button.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="foundations.html">基础规范</a>
+      <a href="button.html" aria-current="page">Button</a>
+      <a href="textbox.html">TextBox</a>
+    </nav>
+    <h1>Button</h1>
+    <section>
+      <h2>正常、悬停、按下、禁用</h2>
+      <div class="ctrl-grid">
+        <div class="ctrl-panel theme-light">
+          <div class="theme-label">
+            <span>Light</span>
+            <span>四态</span>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">主按钮 Primary</div>
+            <div class="btn-line">
+              <span class="btn primary">正常</span>
+              <span class="btn primary hover">Hover</span>
+              <span class="btn primary pressed">按下</span>
+              <span class="btn primary disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">次按钮 Minor</div>
+            <div class="btn-line">
+              <span class="btn minor">正常</span>
+              <span class="btn minor hover">Hover</span>
+              <span class="btn minor pressed">按下</span>
+              <span class="btn minor disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">危险按钮 Danger</div>
+            <div class="btn-line">
+              <span class="btn danger">正常</span>
+              <span class="btn danger hover">Hover</span>
+              <span class="btn danger pressed">按下</span>
+              <span class="btn danger disabled">禁用</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ctrl-panel theme-dark">
+          <div class="theme-label">
+            <span>Dark</span>
+            <span>四态</span>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">主按钮 Primary</div>
+            <div class="btn-line">
+              <span class="btn primary">正常</span>
+              <span class="btn primary hover">Hover</span>
+              <span class="btn primary pressed">按下</span>
+              <span class="btn primary disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">次按钮 Minor</div>
+            <div class="btn-line">
+              <span class="btn minor">正常</span>
+              <span class="btn minor hover">Hover</span>
+              <span class="btn minor pressed">按下</span>
+              <span class="btn minor disabled">禁用</span>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <div class="row-label">危险按钮 Danger</div>
+            <div class="btn-line">
+              <span class="btn danger">正常</span>
+              <span class="btn danger hover">Hover</span>
+              <span class="btn danger pressed">按下</span>
+              <span class="btn danger disabled">禁用</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>试试鼠标按下和松开</h2>
+      <div class="ctrl-grid">
+        <div class="ctrl-panel theme-light">
+          <div class="theme-label">浅色</div>
+          <div class="btn-line">
+            <button type="button" class="btn primary live">保存</button>
+            <button type="button" class="btn minor live">取消</button>
+            <button type="button" class="btn danger live">删除</button>
+            <button class="btn primary live" disabled>保存</button>
+          </div>
+        </div>
+        <div class="ctrl-panel theme-dark">
+          <div class="theme-label">深色</div>
+          <div class="btn-line">
+            <button type="button" class="btn primary live">保存</button>
+            <button type="button" class="btn minor live">取消</button>
+            <button type="button" class="btn danger live">删除</button>
+            <button class="btn primary live" disabled>保存</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
