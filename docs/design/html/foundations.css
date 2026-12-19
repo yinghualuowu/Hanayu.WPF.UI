@@ -14,7 +14,7 @@
 .type-row .meta {
   font-size: 12px;
   line-height: 17px;
-  color: #7c8492;
+  color: #657184;
 }
 
 .type-row .meta b {
@@ -26,7 +26,7 @@
 
 .type-row .meta code {
   font-family: Arial, sans-serif;
-  color: #7c8492;
+  color: #657184;
 }
 
 .preview {
@@ -113,7 +113,7 @@
 .scale-row .lbl {
   font-size: 12px;
   line-height: 16px;
-  color: #7c8492;
+  color: #657184;
 }
 
 .scale-row .lbl b {
@@ -125,7 +125,7 @@
 
 .scale-row .lbl code {
   font-family: Arial, sans-serif;
-  color: #7c8492;
+  color: #657184;
 }
 
 .scale-viz {
@@ -193,7 +193,7 @@
   height: 36px;
   border-radius: 5px;
   background: var(--brand-primary);
-  color: #fff;
+  color: var(--text-onprimary);
   font:
     700 13px/36px "Microsoft YaHei UI",
     sans-serif;
@@ -202,80 +202,6 @@
 
 .opacity-box.dis {
   opacity: var(--opacity-disabled);
-}
-
-.group {
-  margin-bottom: 20px;
-}
-
-.group:last-child {
-  margin-bottom: 0;
-}
-
-.group h3 {
-  font-size: 13px;
-  font-weight: 700;
-  color: #4a5260;
-  margin: 0 0 10px;
-}
-
-.token {
-  display: grid;
-  grid-template-columns: 230px 28px 74px 28px 74px;
-  gap: 10px;
-  align-items: center;
-  padding: 6px 0;
-  border-bottom: 1px dashed #e6eaf0;
-  font-size: 12px;
-}
-
-.token:last-child {
-  border-bottom: 0;
-}
-
-.token .name {
-  line-height: 16px;
-}
-
-.token .name b {
-  display: block;
-  font-weight: 700;
-  color: #4a5260;
-}
-
-.token .name span {
-  display: block;
-  font-size: 11px;
-  color: #7c8492;
-  margin-top: 1px;
-}
-
-.token .chip {
-  height: 22px;
-  border-radius: 4px;
-  border: 1px solid rgba(0, 0, 0, 0.08);
-}
-
-.token code {
-  font-family: Arial, sans-serif;
-  color: #7c8492;
-}
-
-.token-head {
-  display: grid;
-  grid-template-columns: 230px 28px 74px 28px 74px;
-  gap: 10px;
-  font-size: 11px;
-  color: #7c8492;
-  padding-bottom: 4px;
-}
-
-.token-head .light {
-  grid-column: 2 / span 2;
-}
-
-.token-head .dark {
-  grid-column: 4 / span 2;
 }
 
 .font-body {
@@ -305,7 +231,7 @@
 }
 .note-light {
   font-size: 12px;
-  color: #7c8492;
+  color: #657184;
 }
 .space-8 {
   width: 8px;
@@ -338,7 +264,7 @@
   border: 1px solid #d6dce4;
 }
 .stroke-2 {
-  border: 2px solid #5b95f5;
+  border: 2px solid #477ace;
 }
 .stroke-3 {
   border: 3px solid #1e6ff2;
@@ -374,7 +300,7 @@
 }
 .note-light-detail {
   font-size: 12px;
-  color: #7c8492;
+  color: #657184;
   line-height: 18px;
 }
 .text-secondary {
@@ -388,7 +314,7 @@
 }
 .note-light-title {
   font-size: 12px;
-  color: #7c8492;
+  color: #657184;
   margin-bottom: 7px;
 }
 .overlay-dark {
@@ -422,87 +348,132 @@
   color: #b4bcc8;
   margin-bottom: 7px;
 }
-.swatch-text-primary {
-  background: var(--text-primary);
+
+.group,
+.token {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 8px 16px;
 }
-.swatch-text-heading {
-  background: var(--text-heading);
+.group {
+  margin-top: 24px;
+  scroll-margin-top: 18px;
+  color: #526072;
+  font-size: 12px;
 }
-.swatch-text-secondary {
-  background: var(--text-secondary);
+.group h3 {
+  margin: 0;
+  color: #1a1d24;
+  font-size: 14px;
 }
-.swatch-text-muted {
-  background: var(--text-muted);
+.token {
+  grid-column: 1/-1;
+  border-top: 1px solid #e6eaf0;
+  padding-top: 8px;
 }
-.swatch-text-link {
-  background: var(--text-link);
+.token .name {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  overflow-wrap: anywhere;
 }
-.swatch-text-onprimary {
-  background: var(--text-onprimary);
+.name b {
+  color: #263346;
 }
-.swatch-brand-primary {
-  background: var(--brand-primary);
+.token code {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
 }
-.swatch-brand-hover {
-  background: var(--brand-hover);
+.chip {
+  flex: 1;
+  max-width: 120px;
+  height: 26px;
+  border-radius: 4px;
+  border: 1px solid #12141a1c;
 }
-.swatch-brand-pressed {
-  background: var(--brand-pressed);
+.sample-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
 }
-.swatch-brand-subtle {
-  background: var(--brand-subtle);
+.sample-actions .inp {
+  flex: 1;
+  min-width: min(155px, 100%);
 }
-.swatch-bg-outer {
-  background: var(--bg-outer);
+.file-list {
+  margin: 16px 0;
+  background: var(--bg-surface);
+  padding: 4px;
+  border-radius: 6px;
 }
-.swatch-bg-canvas {
-  background: var(--bg-canvas);
+.file-list label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+  border-radius: 4px;
+  cursor: pointer;
 }
-.swatch-bg-header {
-  background: var(--bg-header);
+.file-list small {
+  margin-left: auto;
+  color: var(--text-secondary);
 }
-.swatch-bg-hover {
+.file-list input {
+  accent-color: var(--brand-primary);
+}
+.file-list label:hover {
   background: var(--bg-hover);
 }
-.swatch-bg-warning {
+.file-list label:has(:checked) {
+  background: var(--bg-selected);
+  box-shadow: inset 3px 0 var(--brand-primary);
+}
+.file-list label:has(:checked):hover {
+  background: var(--bg-selected-hover);
+}
+.status {
+  padding: 2px 9px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+.info {
+  color: var(--state-info-text);
+  background: var(--bg-info);
+}
+.success {
+  color: var(--state-success-text);
+  background: var(--state-success-bg);
+}
+.warning {
+  color: var(--state-warning-text);
   background: var(--bg-warning);
 }
-.swatch-border-default {
-  background: var(--border-default);
+.error {
+  color: var(--state-error-text);
+  background: var(--state-error-bg);
 }
-.swatch-border-subtle {
-  background: var(--border-subtle);
-}
-.swatch-border-input {
-  background: var(--border-input);
-}
-.swatch-border-input-hover {
-  background: var(--border-input-hover);
-}
-.swatch-state-danger {
-  background: var(--state-danger);
-}
-.swatch-state-danger-hover {
-  background: var(--state-danger-hover);
-}
-.swatch-state-danger-pressed {
-  background: var(--state-danger-pressed);
-}
-.swatch-state-warning {
-  background: var(--state-warning);
-}
-.swatch-state-success {
-  background: var(--state-success);
-}
-.swatch-state-error-text {
-  background: var(--state-error-text);
-}
-.swatch-state-disabled-bg {
-  background: var(--state-disabled-bg);
-}
-.swatch-state-disabled-text {
-  background: var(--state-disabled-text);
-}
-.swatch-focus-outline {
-  background: var(--focus-outline);
+@media (max-width: 720px) {
+  .group,
+  .token {
+    grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr));
+    column-gap: 8px;
+  }
+  .token code {
+    display: grid;
+    gap: 3px;
+    font-size: 11px;
+  }
+  .chip {
+    height: 18px;
+  }
+  .type-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .type-row .meta {
+    grid-column: 1/-1;
+  }
 }

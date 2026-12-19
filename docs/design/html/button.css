@@ -4,6 +4,10 @@
   flex-wrap: wrap;
 }
 
+.btn-line + .btn-line {
+  margin-top: 12px;
+}
+
 .btn {
   min-height: 36px;
   padding: 0 16px;
@@ -36,8 +40,8 @@
 
 .btn.primary.disabled,
 .btn.primary.live:disabled {
-  background: var(--state-disabled-bg);
-  color: var(--state-disabled-text);
+  background: var(--brand-disabled-bg);
+  color: var(--brand-disabled-text);
 }
 
 .btn.minor {
@@ -54,20 +58,21 @@
 
 .btn.minor.pressed,
 .btn.minor.live:enabled:active {
-  background: var(--brand-subtle);
+  background: var(--bg-selected-hover);
   border-color: var(--brand-primary);
+  box-shadow: inset 0 2px 3px rgba(12, 46, 96, 0.16);
 }
 
 .btn.minor.disabled,
 .btn.minor.live:disabled {
   background: var(--bg-header);
-  border-color: var(--border-default);
+  border-color: var(--border-subtle);
   color: var(--state-disabled-text);
 }
 
 .btn.danger {
   background: var(--state-danger);
-  color: #fff;
+  color: var(--state-on-danger);
 }
 
 .btn.danger.hover,
@@ -83,8 +88,8 @@
 
 .btn.danger.disabled,
 .btn.danger.live:disabled {
-  background: var(--state-disabled-bg);
-  color: var(--state-disabled-text);
+  background: var(--state-danger-disabled-bg);
+  color: var(--state-danger-disabled-text);
 }
 
 .btn.live:enabled {

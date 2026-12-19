@@ -2,32 +2,55 @@
   --text-primary: #1a1d24;
   --text-heading: #12141a;
   --text-secondary: #4a5260;
-  --text-muted: #7c8492;
-  --text-link: #1e6ff2;
+  --text-muted: #657184;
+  --text-placeholder: #687487;
+  --text-link: #1764df;
+  --text-link-hover: #1054c2;
   --text-onprimary: #ffffff;
   --brand-primary: #1e6ff2;
   --brand-hover: #1560d8;
   --brand-pressed: #0f4fb5;
   --brand-subtle: #e8f1fe;
-  --bg-outer: #e2e7ed;
+  --brand-border: #a8c9fa;
+  --bg-outer: #f1f4f8;
   --bg-canvas: #ffffff;
+  --bg-surface: #fafbfd;
   --bg-header: #f5f7fa;
+  --bg-elevated: #ffffff;
   --bg-hover: #eef2f7;
+  --bg-pressed: #e3e9f1;
+  --bg-selected: #e8f1fe;
+  --bg-selected-hover: #dbeafe;
+  --bg-readonly: #f5f7fa;
   --bg-info: #e8f1fe;
   --bg-warning: #fbf3e2;
   --border-default: #d6dce4;
   --border-subtle: #e6eaf0;
-  --border-input: #bac3ce;
-  --border-input-hover: #95a2b2;
-  --state-danger: #e0433a;
-  --state-danger-hover: #c9352d;
+  --border-strong: #bac3ce;
+  --border-input: #828e9f;
+  --border-input-hover: #65758b;
+  --state-danger: #cf3832;
+  --state-danger-hover: #ba302b;
   --state-danger-pressed: #a82a23;
-  --state-warning: #e8912a;
-  --state-success: #1f9d6e;
-  --state-error-text: #c9342d;
+  --state-on-danger: #ffffff;
+  --state-error-text: #b32925;
+  --state-error-bg: #fff0ef;
+  --state-success: #168563;
+  --state-success-text: #10684e;
+  --state-success-bg: #e6f6f0;
+  --state-warning: #c47a12;
+  --state-warning-text: #895309;
+  --state-info-text: #165ab9;
+  /* 禁用背景保留约 12% 的原色，文字单独调色，避免随整个按钮一起变淡。 */
+  --brand-disabled-bg: #e4eefd;
+  --brand-disabled-text: #7891b8;
+  --state-danger-disabled-bg: #f9e7e6;
+  --state-danger-disabled-text: #b98280;
   --state-disabled-bg: #e7ebf0;
-  --state-disabled-text: #9ca4b0;
-  --focus-outline: #5b95f5;
+  --state-disabled-text: #929cab;
+  --selection-background: #174fa8;
+  --selection-foreground: #ffffff;
+  --focus-outline: #477ace;
   --shadow-card: 0 2px 8px rgba(20, 26, 36, 0.07);
   --shadow-dialog: 0 15px 60px rgba(20, 26, 36, 0.17);
   --shadow-toast: 0 4px 12px rgba(20, 26, 36, 0.15);
@@ -39,31 +62,53 @@
   --text-primary: #edf0f5;
   --text-heading: #f7f9fb;
   --text-secondary: #b4bcc8;
-  --text-muted: #848d9a;
+  --text-muted: #9ba6b6;
+  --text-placeholder: #929eaf;
   --text-link: #6ba5ff;
-  --text-onprimary: #ffffff;
+  --text-link-hover: #8db9ff;
+  --text-onprimary: #091120;
   --brand-primary: #4c8dff;
   --brand-hover: #649eff;
   --brand-pressed: #3578ea;
   --brand-subtle: #172a47;
+  --brand-border: #31578b;
   --bg-outer: #121419;
   --bg-canvas: #1a1d23;
+  --bg-surface: #1e222a;
   --bg-header: #22262e;
+  --bg-elevated: #272c35;
   --bg-hover: #2b303a;
+  --bg-pressed: #343b47;
+  --bg-selected: #172a47;
+  --bg-selected-hover: #1d365b;
+  --bg-readonly: #20242b;
   --bg-info: #172a47;
   --bg-warning: #332b1a;
   --border-default: #363e49;
   --border-subtle: #2a3039;
-  --border-input: #4a545f;
-  --border-input-hover: #616d7a;
+  --border-strong: #525e6d;
+  --border-input: #697989;
+  --border-input-hover: #96a5b8;
   --state-danger: #ec5a4f;
   --state-danger-hover: #f5766c;
-  --state-danger-pressed: #cc463d;
-  --state-warning: #f0a042;
+  --state-danger-pressed: #dd5148;
+  --state-on-danger: #091120;
+  --state-error-text: #ff968c;
+  --state-error-bg: #3b2226;
   --state-success: #2fbc86;
-  --state-error-text: #f26f63;
+  --state-success-text: #6cdbb1;
+  --state-success-bg: #13342e;
+  --state-warning: #f0a042;
+  --state-warning-text: #ffc672;
+  --state-info-text: #95beff;
+  --brand-disabled-bg: #202d43;
+  --brand-disabled-text: #7089af;
+  --state-danger-disabled-bg: #332429;
+  --state-danger-disabled-text: #af7775;
   --state-disabled-bg: #2b313a;
-  --state-disabled-text: #606975;
+  --state-disabled-text: #788392;
+  --selection-background: #96bcff;
+  --selection-foreground: #091120;
   --focus-outline: #6ba5ff;
   --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.4);
   --shadow-dialog: 0 15px 60px rgba(0, 0, 0, 0.55);
@@ -77,9 +122,10 @@
 }
 
 body {
-  margin: 0;
-  padding: 32px 40px;
-  background: #eaeef3;
+  margin: 0 auto;
+  max-width: 1440px;
+  padding: 32px clamp(16px, 4vw, 56px);
+  background: #f1f4f8;
   font:
     14px/20px "Microsoft YaHei UI",
     "Microsoft YaHei",
@@ -95,7 +141,7 @@ h1 {
 }
 
 .sub {
-  color: #7c8492;
+  color: #586578;
   font-size: 13px;
   margin-bottom: 8px;
 }
@@ -125,7 +171,7 @@ section > h2 {
 
 .note {
   font-size: 12px;
-  color: #7c8492;
+  color: #586578;
   margin: -6px 0 14px;
 }
 
@@ -136,6 +182,8 @@ section > h2 {
 }
 
 .ctrl-panel {
+  min-width: 0;
+  color: var(--text-primary);
   border: 1px solid var(--border-default);
   border-radius: 8px;
   padding: 16px 18px;
@@ -167,13 +215,13 @@ section > h2 {
 
 nav {
   display: flex;
-  gap: 20px;
+  gap: 12px 20px;
   margin-bottom: 26px;
   flex-wrap: wrap;
 }
 
 nav a {
-  color: #155fcf;
+  color: #4a5260;
   text-decoration: none;
 }
 
@@ -198,5 +246,31 @@ section {
 
   .ctrl-grid {
     grid-template-columns: 1fr;
+  }
+}
+.theme-dark {
+  color-scheme: dark;
+}
+nav a:hover {
+  color: #155fcf;
+}
+h1 {
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+.theme-light ::selection,
+.theme-dark ::selection {
+  background: var(--selection-background);
+  color: var(--selection-foreground);
+}
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+  section {
+    padding: 16px;
+  }
+  nav {
+    font-size: 13px;
   }
 }

@@ -7,15 +7,22 @@
 
     <link rel="stylesheet" href="theme.css" />
     <link rel="stylesheet" href="foundations.css" />
+    <script defer src="colors.js"></script>
   </head>
 
   <body>
-    <nav>
+    <nav aria-label="演示页面">
+      <a href="hanayu-theme.html">主题总览</a>
       <a href="foundations.html" aria-current="page">基础规范</a>
       <a href="button.html">Button</a>
       <a href="textbox.html">TextBox</a>
     </nav>
     <h1>基础规范</h1>
+    <nav aria-label="页内导航">
+      <a href="#colors">语义色</a>
+      <a href="#type">排版</a>
+      <a href="#spacing">间距</a>
+    </nav>
     <section id="font">
       <h2>字体族</h2>
       <div class="font-body">正文：Microsoft YaHei UI → Microsoft YaHei → PingFang SC → sans-serif</div>
@@ -282,7 +289,7 @@
             <div class="row-label note-light-title">Opacity.Disabled</div>
             <div class="opacity-demo">
               <span class="opacity-box">正常</span>
-              <span class="opacity-box dis">禁用 45%</span>
+              <span class="opacity-box dis">透明度 45%</span>
             </div>
           </div>
         </div>
@@ -314,333 +321,24 @@
             <div class="row-label note-dark-title">Opacity.Disabled</div>
             <div class="opacity-demo">
               <span class="opacity-box">正常</span>
-              <span class="opacity-box dis">禁用 45%</span>
+              <span class="opacity-box dis">透明度 45%</span>
             </div>
           </div>
         </div>
       </div>
     </section>
     <section id="colors">
-      <h2>语义色（Light / Dark 双主题）</h2>
-      <div class="token-head">
-        <span>Token / 说明</span>
-        <span class="light">Light</span>
-        <span class="dark">Dark</span>
-      </div>
-
-      <div class="group">
-        <h3>文字 Text</h3>
-        <div class="token">
-          <span class="name">
-            <b>Text.Primary</b>
-            <span>正文主色</span>
-          </span>
-          <span class="chip swatch-text-primary theme-light"></span>
-          <code>#1A1D24</code>
-          <span class="chip swatch-text-primary theme-dark"></span>
-          <code>#EDF0F5</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Text.Heading</b>
-            <span>标题文字</span>
-          </span>
-          <span class="chip swatch-text-heading theme-light"></span>
-          <code>#12141A</code>
-          <span class="chip swatch-text-heading theme-dark"></span>
-          <code>#F7F9FB</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Text.Secondary</b>
-            <span>次要文字</span>
-          </span>
-          <span class="chip swatch-text-secondary theme-light"></span>
-          <code>#4A5260</code>
-          <span class="chip swatch-text-secondary theme-dark"></span>
-          <code>#B4BCC8</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Text.Muted</b>
-            <span>辅助/弱化文字</span>
-          </span>
-          <span class="chip swatch-text-muted theme-light"></span>
-          <code>#7C8492</code>
-          <span class="chip swatch-text-muted theme-dark"></span>
-          <code>#848D9A</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Text.Link</b>
-            <span>链接文字</span>
-          </span>
-          <span class="chip swatch-text-link theme-light"></span>
-          <code>#1E6FF2</code>
-          <span class="chip swatch-text-link theme-dark"></span>
-          <code>#6BA5FF</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Text.OnPrimary</b>
-            <span>主色上的文字</span>
-          </span>
-          <span class="chip swatch-text-onprimary theme-light"></span>
-          <code>#FFFFFF</code>
-          <span class="chip swatch-text-onprimary theme-light"></span>
-          <code>#FFFFFF</code>
-        </div>
-      </div>
-
-      <div class="group">
-        <h3>品牌 Brand</h3>
-        <div class="token">
-          <span class="name">
-            <b>Brand.Primary</b>
-            <span>品牌主色 · 清透冷蓝</span>
-          </span>
-          <span class="chip swatch-text-link theme-light"></span>
-          <code>#1E6FF2</code>
-          <span class="chip swatch-brand-primary theme-dark"></span>
-          <code>#4C8DFF</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Brand.Hover</b>
-            <span>品牌色悬停</span>
-          </span>
-          <span class="chip swatch-brand-hover theme-light"></span>
-          <code>#1560D8</code>
-          <span class="chip swatch-brand-hover theme-dark"></span>
-          <code>#649EFF</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Brand.Pressed</b>
-            <span>品牌色按下</span>
-          </span>
-          <span class="chip swatch-brand-pressed theme-light"></span>
-          <code>#0F4FB5</code>
-          <span class="chip swatch-brand-pressed theme-dark"></span>
-          <code>#3578EA</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Brand.Subtle</b>
-            <span>品牌浅底</span>
-          </span>
-          <span class="chip swatch-brand-subtle theme-light"></span>
-          <code>#E8F1FE</code>
-          <span class="chip swatch-brand-subtle theme-dark"></span>
-          <code>#172A47</code>
-        </div>
-      </div>
-
-      <div class="group">
-        <h3>背景 Background</h3>
-        <div class="token">
-          <span class="name">
-            <b>Background.Outer</b>
-            <span>画布外底色 · 冷灰</span>
-          </span>
-          <span class="chip swatch-bg-outer theme-light"></span>
-          <code>#E2E7ED</code>
-          <span class="chip swatch-bg-outer theme-dark"></span>
-          <code>#121419</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Background.Canvas</b>
-            <span>页面/卡片底色 · 纯白</span>
-          </span>
-          <span class="chip swatch-text-onprimary theme-light"></span>
-          <code>#FFFFFF</code>
-          <span class="chip swatch-bg-canvas theme-dark"></span>
-          <code>#1A1D23</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Background.Header</b>
-            <span>表头/弱底色</span>
-          </span>
-          <span class="chip swatch-bg-header theme-light"></span>
-          <code>#F5F7FA</code>
-          <span class="chip swatch-bg-header theme-dark"></span>
-          <code>#22262E</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Background.Hover</b>
-            <span>悬停底色</span>
-          </span>
-          <span class="chip swatch-bg-hover theme-light"></span>
-          <code>#EEF2F7</code>
-          <span class="chip swatch-bg-hover theme-dark"></span>
-          <code>#2B303A</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Background.Info</b>
-            <span>信息提示底</span>
-          </span>
-          <span class="chip swatch-brand-subtle theme-light"></span>
-          <code>#E8F1FE</code>
-          <span class="chip swatch-brand-subtle theme-dark"></span>
-          <code>#172A47</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Background.Warning</b>
-            <span>警告提示底</span>
-          </span>
-          <span class="chip swatch-bg-warning theme-light"></span>
-          <code>#FBF3E2</code>
-          <span class="chip swatch-bg-warning theme-dark"></span>
-          <code>#332B1A</code>
-        </div>
-      </div>
-
-      <div class="group">
-        <h3>边框 Border</h3>
-        <div class="token">
-          <span class="name">
-            <b>Border.Default</b>
-            <span>默认边框</span>
-          </span>
-          <span class="chip swatch-border-default theme-light"></span>
-          <code>#D6DCE4</code>
-          <span class="chip swatch-border-default theme-dark"></span>
-          <code>#363E49</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Border.Subtle</b>
-            <span>弱化边框</span>
-          </span>
-          <span class="chip swatch-border-subtle theme-light"></span>
-          <code>#E6EAF0</code>
-          <span class="chip swatch-border-subtle theme-dark"></span>
-          <code>#2A3039</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Border.Input</b>
-            <span>输入框边框</span>
-          </span>
-          <span class="chip swatch-border-input theme-light"></span>
-          <code>#BAC3CE</code>
-          <span class="chip swatch-border-input theme-dark"></span>
-          <code>#4A545F</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>Border.InputHover</b>
-            <span>输入框悬停边框</span>
-          </span>
-          <span class="chip swatch-border-input-hover theme-light"></span>
-          <code>#95A2B2</code>
-          <span class="chip swatch-border-input-hover theme-dark"></span>
-          <code>#616D7A</code>
-        </div>
-      </div>
-
-      <div class="group">
-        <h3>状态 State</h3>
-        <div class="token">
-          <span class="name">
-            <b>State.Danger</b>
-            <span>危险/错误 · 朱红</span>
-          </span>
-          <span class="chip swatch-state-danger theme-light"></span>
-          <code>#E0433A</code>
-          <span class="chip swatch-state-danger theme-dark"></span>
-          <code>#EC5A4F</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>State.DangerHover</b>
-            <span>危险悬停</span>
-          </span>
-          <span class="chip swatch-state-danger-hover theme-light"></span>
-          <code>#C9352D</code>
-          <span class="chip swatch-state-danger-hover theme-dark"></span>
-          <code>#F5766C</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>State.DangerPressed</b>
-            <span>危险按下</span>
-          </span>
-          <span class="chip swatch-state-danger-pressed theme-light"></span>
-          <code>#A82A23</code>
-          <span class="chip swatch-state-danger-pressed theme-dark"></span>
-          <code>#CC463D</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>State.Warning</b>
-            <span>警告 · 橙黄</span>
-          </span>
-          <span class="chip swatch-state-warning theme-light"></span>
-          <code>#E8912A</code>
-          <span class="chip swatch-state-warning theme-dark"></span>
-          <code>#F0A042</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>State.Success</b>
-            <span>成功 · 翠绿</span>
-          </span>
-          <span class="chip swatch-state-success theme-light"></span>
-          <code>#1F9D6E</code>
-          <span class="chip swatch-state-success theme-dark"></span>
-          <code>#2FBC86</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>State.ErrorText</b>
-            <span>错误文字</span>
-          </span>
-          <span class="chip swatch-state-error-text theme-light"></span>
-          <code>#C9342D</code>
-          <span class="chip swatch-state-error-text theme-dark"></span>
-          <code>#F26F63</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>State.DisabledBg</b>
-            <span>禁用底色 · 灰</span>
-          </span>
-          <span class="chip swatch-state-disabled-bg theme-light"></span>
-          <code>#E7EBF0</code>
-          <span class="chip swatch-state-disabled-bg theme-dark"></span>
-          <code>#2B313A</code>
-        </div>
-        <div class="token">
-          <span class="name">
-            <b>State.DisabledText</b>
-            <span>禁用文字 · 灰</span>
-          </span>
-          <span class="chip swatch-state-disabled-text theme-light"></span>
-          <code>#9CA4B0</code>
-          <span class="chip swatch-state-disabled-text theme-dark"></span>
-          <code>#606975</code>
-        </div>
-      </div>
-
-      <div class="group">
-        <h3>焦点 Focus</h3>
-        <div class="token">
-          <span class="name">
-            <b>Focus.Outline</b>
-            <span>焦点描边 · 亮蓝</span>
-          </span>
-          <span class="chip swatch-focus-outline theme-light"></span>
-          <code>#5B95F5</code>
-          <span class="chip swatch-text-link theme-dark"></span>
-          <code>#6BA5FF</code>
-        </div>
-      </div>
+      <h2>语义色</h2>
+      <nav aria-label="色板分组">
+        <a href="#Text">文字</a>
+        <a href="#Brand">品牌</a>
+        <a href="#Background">背景</a>
+        <a href="#Border">边框</a>
+        <a href="#State">状态</a>
+        <a href="#Selection">文本选择</a>
+        <a href="#Focus">焦点</a>
+      </nav>
+      <noscript>请启用 JavaScript 以读取主题变量。</noscript>
     </section>
   </body>
 </html>

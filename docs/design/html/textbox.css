@@ -23,7 +23,7 @@
 }
 
 .inp.pressed,
-.inp.live:focus {
+.inp.live:enabled:focus {
   border-color: var(--brand-primary);
   box-shadow: 0 0 0 3px var(--brand-subtle);
 }
@@ -52,6 +52,16 @@
   outline: 2px solid transparent;
 }
 
-.ctrl-panel {
-  min-width: 0;
+.inp::placeholder {
+  color: var(--text-placeholder);
+  opacity: 1;
+}
+.inp.live:read-only:enabled {
+  background: var(--bg-readonly);
+}
+.inp {
+  max-width: 100%;
+}
+.inp-col {
+  max-width: 100%;
 }

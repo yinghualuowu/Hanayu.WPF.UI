@@ -9,7 +9,8 @@
     <link rel="stylesheet" href="textbox.css" />
   </head>
   <body>
-    <nav>
+    <nav aria-label="演示页面">
+      <a href="hanayu-theme.html">主题总览</a>
       <a href="foundations.html">基础规范</a>
       <a href="button.html">Button</a>
       <a href="textbox.html" aria-current="page">TextBox</a>
@@ -82,6 +83,7 @@
           <div class="theme-label">浅色</div>
           <div class="inp-line">
             <input class="inp live" aria-label="名称" placeholder="请输入名称" />
+            <input class="inp live" readonly aria-label="只读示例" value="只读内容" />
             <input class="inp live" disabled value="不可编辑" />
           </div>
         </div>
@@ -89,6 +91,7 @@
           <div class="theme-label">深色</div>
           <div class="inp-line">
             <input class="inp live" aria-label="名称" placeholder="请输入名称" />
+            <input class="inp live" readonly aria-label="只读示例" value="只读内容" />
             <input class="inp live" disabled value="不可编辑" />
           </div>
         </div>
